@@ -581,33 +581,36 @@ URL:https://edendivision.dothome.co.kr/events/디어브-리리이베
 END:VEVENT
 BEGIN:VEVENT
 UID:eden-251@edendivision
-DTSTAMP:20261031T053627Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:[공개 예정] H7KD · NO LiMIT · ORIKA
+DTSTAMP:20261201T155955Z
+DTSTART;TZID=Asia/Seoul:20261205T133000
+DTEND;TZID=Asia/Seoul:20261205T153000
+SUMMARY:LIVE in SETi vol.100 SP
+LOCATION:세티 라이브홀
 DESCRIPTION:出演: H7KD · NO LiMIT · ORIKA\nhttps://edendivision.dothom
- e.co.kr/events/세티
-URL:https://edendivision.dothome.co.kr/events/세티
+ e.co.kr/events/live-in-seti-vol-100
+URL:https://edendivision.dothome.co.kr/events/live-in-seti-vol-100
 END:VEVENT
 BEGIN:VEVENT
 UID:eden-252@edendivision
-DTSTAMP:20261029T182706Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:[공개 예정] NO LiMIT
-DESCRIPTION:出演: NO LiMIT\nhttps://edendivision.dothome.co.kr/events/
- 세티-6ca9
-URL:https://edendivision.dothome.co.kr/events/세티-6ca9
+DTSTAMP:20261201T155955Z
+DTSTART;TZID=Asia/Seoul:20261206T115000
+DTEND;TZID=Asia/Seoul:20261206T135000
+SUMMARY:SETi FES Vol.44
+LOCATION:세티 라이브홀
+DESCRIPTION:出演: NO LiMIT · ORIKA\nhttps://edendivision.dothome.co.kr/
+ events/seti-fes-vol-44
+URL:https://edendivision.dothome.co.kr/events/seti-fes-vol-44
 END:VEVENT
 BEGIN:VEVENT
 UID:eden-253@edendivision
-DTSTAMP:20261101T055830Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:[공개 예정] H7KD · HAKAZE · NO LiMIT
-DESCRIPTION:出演: H7KD · HAKAZE · NO LiMIT\nhttps://edendivision.dotho
- me.co.kr/events/에덴-매쉬업-2d97
-URL:https://edendivision.dothome.co.kr/events/에덴-매쉬업-2d97
+DTSTAMP:20261201T155955Z
+DTSTART;TZID=Asia/Seoul:20261208T183000
+DTEND;TZID=Asia/Seoul:20261208T203000
+SUMMARY:EDEN Mash-up! vol.28
+LOCATION:프리즘홀
+DESCRIPTION:出演: H7KD · HAKAZE · IDOL PREVIEW PROJECT · NO LiMIT\nht
+ tps://edendivision.dothome.co.kr/events/eden-mash-up-vol-28
+URL:https://edendivision.dothome.co.kr/events/eden-mash-up-vol-28
 END:VEVENT
 BEGIN:VEVENT
 UID:eden-254@edendivision
@@ -631,14 +634,16 @@ DESCRIPTION:出演: H7KD · LuciDreaM · NO LiMIT · ORIKA\nhttps://edendi
 URL:https://edendivision.dothome.co.kr/events/null
 END:VEVENT
 BEGIN:VEVENT
-UID:eden-255@edendivision
-DTSTAMP:20261031T053627Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:[공개 예정] H7KD · NO LiMIT
-DESCRIPTION:出演: H7KD · NO LiMIT\nhttps://edendivision.dothome.co.kr/e
- vents/에덴-매쉬업-3442
-URL:https://edendivision.dothome.co.kr/events/에덴-매쉬업-3442
+UID:eden-277@edendivision
+DTSTAMP:20261201T155955Z
+DTSTART;TZID=Asia/Seoul:20261216T184000
+DTEND;TZID=Asia/Seoul:20261216T204000
+SUMMARY:2026 Iroha Birthday Live 푸른 장미와 십자가의 맹세2
+LOCATION:옥타바리움
+DESCRIPTION:出演: NO LiMIT\nhttps://edendivision.dothome.co.kr/events/
+ 푸른-장미와-십자가의-맹세2
+URL:https://edendivision.dothome.co.kr/events/푸른-장미와-십자가
+ 의-맹세2
 END:VEVENT
 BEGIN:VEVENT
 UID:eden-256@edendivision
@@ -653,10 +658,11 @@ URL:https://edendivision.dothome.co.kr/events/마포구5기
 END:VEVENT
 BEGIN:VEVENT
 UID:eden-208@edendivision
-DTSTAMP:20261029T182706Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:[공개 예정] LuciDreaM · NO LiMIT
+DTSTAMP:20261201T155955Z
+DTSTART;TZID=Asia/Seoul:20261219T160000
+DTEND;TZID=Asia/Seoul:20261219T180000
+SUMMARY:ANOMALY:61
+LOCATION:프리즘홀
 DESCRIPTION:出演: LuciDreaM · NO LiMIT\nhttps://edendivision.dothome.co
  .kr/events/유나생탄
 URL:https://edendivision.dothome.co.kr/events/유나생탄
@@ -673,13 +679,15 @@ URL:https://edendivision.dothome.co.kr/events/오리카주최
 END:VEVENT
 BEGIN:VEVENT
 UID:eden-258@edendivision
-DTSTAMP:20261101T055830Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:[공개 예정] H7KD · HAKAZE · LuciDreaM · NO LiMIT · ORIKA
+DTSTAMP:20261201T155955Z
+DTSTART;TZID=Asia/Seoul:20261224T180000
+DTEND;TZID=Asia/Seoul:20261224T200000
+SUMMARY:2026 PARADIS X-mas eve special
+LOCATION:웨스트브릿지 라이브홀
 DESCRIPTION:出演: H7KD · HAKAZE · LuciDreaM · NO LiMIT · ORIKA\nhttp
- s://edendivision.dothome.co.kr/events/에덴-크리스마스
-URL:https://edendivision.dothome.co.kr/events/에덴-크리스마스
+ s://edendivision.dothome.co.kr/events/2026-paradis-x-mas-eve-special
+URL:https://edendivision.dothome.co.kr/events/2026-paradis-x-mas-eve-speci
+ al
 END:VEVENT
 BEGIN:VEVENT
 UID:eden-259@edendivision
@@ -720,5 +728,85 @@ SUMMARY:[공개 예정] NO LiMIT
 DESCRIPTION:出演: NO LiMIT\nhttps://edendivision.dothome.co.kr/events/
  노리밋-리리이베-0422
 URL:https://edendivision.dothome.co.kr/events/노리밋-리리이베-0422
+END:VEVENT
+BEGIN:VEVENT
+UID:eden-278@edendivision
+DTSTAMP:20261201T155955Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:[공개 예정] NO LiMIT
+DESCRIPTION:出演: NO LiMIT\nhttps://edendivision.dothome.co.kr/events/
+ 리유-생탄
+URL:https://edendivision.dothome.co.kr/events/리유-생탄
+END:VEVENT
+BEGIN:VEVENT
+UID:eden-279@edendivision
+DTSTAMP:20261201T155955Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:[공개 예정] NO LiMIT
+DESCRIPTION:出演: NO LiMIT\nhttps://edendivision.dothome.co.kr/events/
+ 히로생탄
+URL:https://edendivision.dothome.co.kr/events/히로생탄
+END:VEVENT
+BEGIN:VEVENT
+UID:eden-280@edendivision
+DTSTAMP:20261201T155955Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:[공개 예정] LuciDreaM · NO LiMIT
+DESCRIPTION:出演: LuciDreaM · NO LiMIT\nhttps://edendivision.dothome.co
+ .kr/events/라우드림
+URL:https://edendivision.dothome.co.kr/events/라우드림
+END:VEVENT
+BEGIN:VEVENT
+UID:eden-281@edendivision
+DTSTAMP:20261201T155955Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:[공개 예정] NO LiMIT
+DESCRIPTION:出演: NO LiMIT\nhttps://edendivision.dothome.co.kr/events/
+ 에덴-주최
+URL:https://edendivision.dothome.co.kr/events/에덴-주최
+END:VEVENT
+BEGIN:VEVENT
+UID:eden-282@edendivision
+DTSTAMP:20261201T155955Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:[공개 예정] NO LiMIT
+DESCRIPTION:出演: NO LiMIT\nhttps://edendivision.dothome.co.kr/events/
+ 브렉더리밋3
+URL:https://edendivision.dothome.co.kr/events/브렉더리밋3
+END:VEVENT
+BEGIN:VEVENT
+UID:eden-283@edendivision
+DTSTAMP:20261201T155955Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:[공개 예정] NO LiMIT
+DESCRIPTION:出演: NO LiMIT\nhttps://edendivision.dothome.co.kr/events/
+ 루비-생탄
+URL:https://edendivision.dothome.co.kr/events/루비-생탄
+END:VEVENT
+BEGIN:VEVENT
+UID:eden-284@edendivision
+DTSTAMP:20261201T155955Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:[공개 예정] NO LiMIT
+DESCRIPTION:出演: NO LiMIT\nhttps://edendivision.dothome.co.kr/events/
+ 메쉬업
+URL:https://edendivision.dothome.co.kr/events/메쉬업
+END:VEVENT
+BEGIN:VEVENT
+UID:eden-285@edendivision
+DTSTAMP:20261201T155955Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:[공개 예정] NO LiMIT
+DESCRIPTION:出演: NO LiMIT\nhttps://edendivision.dothome.co.kr/events/
+ 파라서브
+URL:https://edendivision.dothome.co.kr/events/파라서브
 END:VEVENT
 END:VCALENDAR
