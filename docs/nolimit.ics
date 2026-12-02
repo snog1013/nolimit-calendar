@@ -614,13 +614,14 @@ URL:https://edendivision.dothome.co.kr/events/eden-mash-up-vol-28
 END:VEVENT
 BEGIN:VEVENT
 UID:eden-254@edendivision
-DTSTAMP:20261029T182706Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:[공개 예정] LuciDreaM · NO LiMIT
-DESCRIPTION:出演: LuciDreaM · NO LiMIT\nhttps://edendivision.dothome.co
- .kr/events/파라디스섭스테
-URL:https://edendivision.dothome.co.kr/events/파라디스섭스테
+DTSTAMP:20261202T150517Z
+DTSTART;TZID=Asia/Seoul:20261210T190000
+DTEND;TZID=Asia/Seoul:20261210T210000
+SUMMARY:PARADIS SUB-STAGE
+LOCATION:프리즘홀
+DESCRIPTION:出演: IDOL PREVIEW PROJECT · LuciDreaM · NO LiMIT\nhttps:/
+ /edendivision.dothome.co.kr/events/paradis-sub-stage-c862
+URL:https://edendivision.dothome.co.kr/events/paradis-sub-stage-c862
 END:VEVENT
 BEGIN:VEVENT
 UID:eden-207@edendivision
