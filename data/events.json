@@ -565,9 +565,9 @@
   "title": "2026 Iroha Birthday Live 푸른 장미와 십자가의 맹세2",
   "time": "18:40",
   "venue": "옥타바리움",
-  "groups": "NO LiMIT",
+  "groups": "HAKAZE · NO LiMIT",
   "url": "https://edendivision.dothome.co.kr/events/푸른-장미와-십자가의-맹세2",
-  "stamp": "20261201T155955Z"
+  "stamp": "20261207T131549Z"
  },
  "256": {
   "id": "256",
@@ -612,22 +612,32 @@
  "259": {
   "id": "259",
   "date": "2026-12-25",
-  "title": "[공개 예정]",
-  "time": "",
-  "venue": "",
-  "groups": "H7KD · HAKAZE · LuciDreaM · NO LiMIT · ORIKA",
+  "title": "IDOL FEVER MEGA STAGE [CHRISTMAS SPECIAL] DAY",
+  "time": "12:00",
+  "venue": "아스트라홀",
+  "groups": "HAKAZE · IDOL PREVIEW PROJECT · NO LiMIT",
   "url": "https://edendivision.dothome.co.kr/events/피버-메가",
-  "stamp": "20261101T055830Z"
+  "stamp": "20261207T131549Z"
  },
  "235": {
   "id": "235",
   "date": "2026-12-27",
+  "title": "2026 RIKO Birthday Live 『HELLO SUNSHINE!』",
+  "time": "16:30",
+  "venue": "웨스트브릿지 라이브홀",
+  "groups": "H7KD · NO LiMIT · ORIKA",
+  "url": "https://edendivision.dothome.co.kr/events/리코-생탄",
+  "stamp": "20261207T131549Z"
+ },
+ "293": {
+  "id": "293",
+  "date": "2027-01-02",
   "title": "[공개 예정]",
   "time": "",
   "venue": "",
-  "groups": "H7KD · NO LiMIT · ORIKA",
-  "url": "https://edendivision.dothome.co.kr/events/리코-생탄",
-  "stamp": "20260924T160917Z"
+  "groups": "H7KD · HAKAZE · NO LiMIT · ORIKA",
+  "url": "https://edendivision.dothome.co.kr/events/피버",
+  "stamp": "20261207T131549Z"
  },
  "265": {
   "id": "265",
@@ -645,9 +655,9 @@
   "title": "[공개 예정]",
   "time": "",
   "venue": "",
-  "groups": "NO LiMIT",
+  "groups": "NO LiMIT · ORIKA",
   "url": "https://edendivision.dothome.co.kr/events/노리밋-리리이베-0422",
-  "stamp": "20261118T113639Z"
+  "stamp": "20261207T131549Z"
  },
  "278": {
   "id": "278",
@@ -685,9 +695,9 @@
   "title": "[공개 예정]",
   "time": "",
   "venue": "",
-  "groups": "NO LiMIT",
+  "groups": "H7KD · HAKAZE · NO LiMIT",
   "url": "https://edendivision.dothome.co.kr/events/에덴-주최",
-  "stamp": "20261201T155955Z"
+  "stamp": "20261207T131549Z"
  },
  "282": {
   "id": "282",
@@ -695,9 +705,9 @@
   "title": "[공개 예정]",
   "time": "",
   "venue": "",
-  "groups": "NO LiMIT",
+  "groups": "HAKAZE · NO LiMIT · ORIKA",
   "url": "https://edendivision.dothome.co.kr/events/브렉더리밋3",
-  "stamp": "20261201T155955Z"
+  "stamp": "20261207T131549Z"
  },
  "283": {
   "id": "283",
@@ -709,15 +719,25 @@
   "url": "https://edendivision.dothome.co.kr/events/루비-생탄",
   "stamp": "20261201T155955Z"
  },
+ "300": {
+  "id": "300",
+  "date": "2027-01-24",
+  "title": "[공개 예정]",
+  "time": "",
+  "venue": "",
+  "groups": "HAKAZE · NO LiMIT · ORIKA",
+  "url": "https://edendivision.dothome.co.kr/events/오리카-리리이베-a07b",
+  "stamp": "20261207T131549Z"
+ },
  "284": {
   "id": "284",
   "date": "2027-01-26",
   "title": "[공개 예정]",
   "time": "",
   "venue": "",
-  "groups": "NO LiMIT",
+  "groups": "H7KD · HAKAZE · NO LiMIT",
   "url": "https://edendivision.dothome.co.kr/events/메쉬업",
-  "stamp": "20261201T155955Z"
+  "stamp": "20261207T131549Z"
  },
  "285": {
   "id": "285",
@@ -725,8 +745,8 @@
   "title": "[공개 예정]",
   "time": "",
   "venue": "",
-  "groups": "NO LiMIT",
+  "groups": "HAKAZE · NO LiMIT",
   "url": "https://edendivision.dothome.co.kr/events/파라서브",
-  "stamp": "20261201T155955Z"
+  "stamp": "20261207T131549Z"
  }
 }
