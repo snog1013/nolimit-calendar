@@ -744,13 +744,14 @@ URL:https://edendivision.dothome.co.kr/events/노리밋-리리이베-0422
 END:VEVENT
 BEGIN:VEVENT
 UID:eden-278@edendivision
-DTSTAMP:20261201T155955Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:[공개 예정] NO LiMIT
-DESCRIPTION:出演: NO LiMIT\nhttps://edendivision.dothome.co.kr/events/
- 리유-생탄
-URL:https://edendivision.dothome.co.kr/events/리유-생탄
+DTSTAMP:20261210T093141Z
+DTSTART;TZID=Asia/Seoul:20270109T160000
+DTEND;TZID=Asia/Seoul:20270109T180000
+SUMMARY:2027 Riyu Birthday Live: 好
+LOCATION:프리즘홀
+DESCRIPTION:出演: NO LiMIT\nhttps://edendivision.dothome.co.kr/events/ri
+ yu-birthday-live-好
+URL:https://edendivision.dothome.co.kr/events/riyu-birthday-live-好
 END:VEVENT
 BEGIN:VEVENT
 UID:eden-279@edendivision
