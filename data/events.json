@@ -592,12 +592,12 @@
  "257": {
   "id": "257",
   "date": "2026-12-22",
-  "title": "[공개 예정]",
-  "time": "",
-  "venue": "",
+  "title": "Lagacy vol.2",
+  "time": "18:50",
+  "venue": "프리즘홀",
   "groups": "LuciDreaM · NO LiMIT · ORIKA",
-  "url": "https://edendivision.dothome.co.kr/events/오리카주최",
-  "stamp": "20261029T182706Z"
+  "url": "https://edendivision.dothome.co.kr/events/lagacy-vol-2",
+  "stamp": "20261211T055001Z"
  },
  "258": {
   "id": "258",
@@ -627,16 +627,6 @@
   "venue": "웨스트브릿지 라이브홀",
   "groups": "H7KD · NO LiMIT · ORIKA",
   "url": "https://edendivision.dothome.co.kr/events/리코-생탄",
-  "stamp": "20261207T131549Z"
- },
- "293": {
-  "id": "293",
-  "date": "2027-01-02",
-  "title": "[공개 예정]",
-  "time": "",
-  "venue": "",
-  "groups": "H7KD · HAKAZE · NO LiMIT · ORIKA",
-  "url": "https://edendivision.dothome.co.kr/events/피버",
   "stamp": "20261207T131549Z"
  },
  "265": {
@@ -715,9 +705,9 @@
   "title": "[공개 예정]",
   "time": "",
   "venue": "",
-  "groups": "NO LiMIT",
+  "groups": "H7KD · LuciDreaM · NO LiMIT · ORIKA",
   "url": "https://edendivision.dothome.co.kr/events/루비-생탄",
-  "stamp": "20261201T155955Z"
+  "stamp": "20261211T055001Z"
  },
  "300": {
   "id": "300",
@@ -748,5 +738,95 @@
   "groups": "HAKAZE · NO LiMIT",
   "url": "https://edendivision.dothome.co.kr/events/파라서브",
   "stamp": "20261207T131549Z"
+ },
+ "306": {
+  "id": "306",
+  "date": "2027-01-30",
+  "title": "[공개 예정]",
+  "time": "",
+  "venue": "",
+  "groups": "NO LiMIT",
+  "url": "https://edendivision.dothome.co.kr/events/스티카-오히로메",
+  "stamp": "20261211T055001Z"
+ },
+ "307": {
+  "id": "307",
+  "date": "2027-01-31",
+  "title": "[공개 예정]",
+  "time": "",
+  "venue": "",
+  "groups": "H7KD · HAKAZE · NO LiMIT",
+  "url": "https://edendivision.dothome.co.kr/events/아이돌피버-vol",
+  "stamp": "20261211T055001Z"
+ },
+ "308": {
+  "id": "308",
+  "date": "2027-02-02",
+  "title": "[공개 예정]",
+  "time": "",
+  "venue": "",
+  "groups": "HAKAZE · LuciDreaM · NO LiMIT",
+  "url": "https://edendivision.dothome.co.kr/events/에덴-매쉬업-vol",
+  "stamp": "20261211T055001Z"
+ },
+ "309": {
+  "id": "309",
+  "date": "2027-02-06",
+  "title": "[공개 예정]",
+  "time": "",
+  "venue": "",
+  "groups": "LuciDreaM · NO LiMIT",
+  "url": "https://edendivision.dothome.co.kr/events/아이돌-블레이즈-예정",
+  "stamp": "20261211T055001Z"
+ },
+ "310": {
+  "id": "310",
+  "date": "2027-02-08",
+  "title": "[공개 예정]",
+  "time": "",
+  "venue": "",
+  "groups": "H7KD · HAKAZE · LuciDreaM · NO LiMIT · ORIKA",
+  "url": "https://edendivision.dothome.co.kr/events/에덴-매쉬업-설날",
+  "stamp": "20261211T055001Z"
+ },
+ "311": {
+  "id": "311",
+  "date": "2027-02-14",
+  "title": "[공개 예정]",
+  "time": "",
+  "venue": "",
+  "groups": "H7KD · HAKAZE · LuciDreaM · NO LiMIT · ORIKA",
+  "url": "https://edendivision.dothome.co.kr/events/아이돌-피버-메가-발렌타인",
+  "stamp": "20261211T055001Z"
+ },
+ "312": {
+  "id": "312",
+  "date": "2027-02-16",
+  "title": "[공개 예정]",
+  "time": "",
+  "venue": "",
+  "groups": "HAKAZE · NO LiMIT · ORIKA",
+  "url": "https://edendivision.dothome.co.kr/events/legacy-vol-3",
+  "stamp": "20261211T055001Z"
+ },
+ "314": {
+  "id": "314",
+  "date": "2027-02-18",
+  "title": "[공개 예정]",
+  "time": "",
+  "venue": "",
+  "groups": "NO LiMIT",
+  "url": "https://edendivision.dothome.co.kr/events/타이반-예정",
+  "stamp": "20261211T055001Z"
+ },
+ "315": {
+  "id": "315",
+  "date": "2027-02-19",
+  "title": "[공개 예정]",
+  "time": "",
+  "venue": "",
+  "groups": "NO LiMIT",
+  "url": "https://edendivision.dothome.co.kr/events/퓨어-생일-라이브",
+  "stamp": "20261211T055001Z"
  }
 }

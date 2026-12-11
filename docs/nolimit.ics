@@ -670,13 +670,14 @@ URL:https://edendivision.dothome.co.kr/events/유나생탄
 END:VEVENT
 BEGIN:VEVENT
 UID:eden-257@edendivision
-DTSTAMP:20261029T182706Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:[공개 예정] LuciDreaM · NO LiMIT · ORIKA
+DTSTAMP:20261211T055001Z
+DTSTART;TZID=Asia/Seoul:20261222T185000
+DTEND;TZID=Asia/Seoul:20261222T205000
+SUMMARY:Lagacy vol.2
+LOCATION:프리즘홀
 DESCRIPTION:出演: LuciDreaM · NO LiMIT · ORIKA\nhttps://edendivision.d
- othome.co.kr/events/오리카주최
-URL:https://edendivision.dothome.co.kr/events/오리카주최
+ othome.co.kr/events/lagacy-vol-2
+URL:https://edendivision.dothome.co.kr/events/lagacy-vol-2
 END:VEVENT
 BEGIN:VEVENT
 UID:eden-258@edendivision
@@ -711,16 +712,6 @@ LOCATION:웨스트브릿지 라이브홀
 DESCRIPTION:出演: H7KD · NO LiMIT · ORIKA\nhttps://edendivision.dothom
  e.co.kr/events/리코-생탄
 URL:https://edendivision.dothome.co.kr/events/리코-생탄
-END:VEVENT
-BEGIN:VEVENT
-UID:eden-293@edendivision
-DTSTAMP:20261207T131549Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-SUMMARY:[공개 예정] H7KD · HAKAZE · NO LiMIT · ORIKA
-DESCRIPTION:出演: H7KD · HAKAZE · NO LiMIT · ORIKA\nhttps://edendivis
- ion.dothome.co.kr/events/피버
-URL:https://edendivision.dothome.co.kr/events/피버
 END:VEVENT
 BEGIN:VEVENT
 UID:eden-265@edendivision
@@ -795,12 +786,12 @@ URL:https://edendivision.dothome.co.kr/events/브렉더리밋3
 END:VEVENT
 BEGIN:VEVENT
 UID:eden-283@edendivision
-DTSTAMP:20261201T155955Z
+DTSTAMP:20261211T055001Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:[공개 예정] NO LiMIT
-DESCRIPTION:出演: NO LiMIT\nhttps://edendivision.dothome.co.kr/events/
- 루비-생탄
+SUMMARY:[공개 예정] H7KD · LuciDreaM · NO LiMIT · ORIKA
+DESCRIPTION:出演: H7KD · LuciDreaM · NO LiMIT · ORIKA\nhttps://edendi
+ vision.dothome.co.kr/events/루비-생탄
 URL:https://edendivision.dothome.co.kr/events/루비-생탄
 END:VEVENT
 BEGIN:VEVENT
@@ -832,5 +823,98 @@ SUMMARY:[공개 예정] HAKAZE · NO LiMIT
 DESCRIPTION:出演: HAKAZE · NO LiMIT\nhttps://edendivision.dothome.co.kr
  /events/파라서브
 URL:https://edendivision.dothome.co.kr/events/파라서브
+END:VEVENT
+BEGIN:VEVENT
+UID:eden-306@edendivision
+DTSTAMP:20261211T055001Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:[공개 예정] NO LiMIT
+DESCRIPTION:出演: NO LiMIT\nhttps://edendivision.dothome.co.kr/events/
+ 스티카-오히로메
+URL:https://edendivision.dothome.co.kr/events/스티카-오히로메
+END:VEVENT
+BEGIN:VEVENT
+UID:eden-307@edendivision
+DTSTAMP:20261211T055001Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:[공개 예정] H7KD · HAKAZE · NO LiMIT
+DESCRIPTION:出演: H7KD · HAKAZE · NO LiMIT\nhttps://edendivision.dotho
+ me.co.kr/events/아이돌피버-vol
+URL:https://edendivision.dothome.co.kr/events/아이돌피버-vol
+END:VEVENT
+BEGIN:VEVENT
+UID:eden-308@edendivision
+DTSTAMP:20261211T055001Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:[공개 예정] HAKAZE · LuciDreaM · NO LiMIT
+DESCRIPTION:出演: HAKAZE · LuciDreaM · NO LiMIT\nhttps://edendivision.
+ dothome.co.kr/events/에덴-매쉬업-vol
+URL:https://edendivision.dothome.co.kr/events/에덴-매쉬업-vol
+END:VEVENT
+BEGIN:VEVENT
+UID:eden-309@edendivision
+DTSTAMP:20261211T055001Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:[공개 예정] LuciDreaM · NO LiMIT
+DESCRIPTION:出演: LuciDreaM · NO LiMIT\nhttps://edendivision.dothome.co
+ .kr/events/아이돌-블레이즈-예정
+URL:https://edendivision.dothome.co.kr/events/아이돌-블레이즈-예
+ 정
+END:VEVENT
+BEGIN:VEVENT
+UID:eden-310@edendivision
+DTSTAMP:20261211T055001Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:[공개 예정] H7KD · HAKAZE · LuciDreaM · NO LiMIT · ORIKA
+DESCRIPTION:出演: H7KD · HAKAZE · LuciDreaM · NO LiMIT · ORIKA\nhttp
+ s://edendivision.dothome.co.kr/events/에덴-매쉬업-설날
+URL:https://edendivision.dothome.co.kr/events/에덴-매쉬업-설날
+END:VEVENT
+BEGIN:VEVENT
+UID:eden-311@edendivision
+DTSTAMP:20261211T055001Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:[공개 예정] H7KD · HAKAZE · LuciDreaM · NO LiMIT · ORIKA
+DESCRIPTION:出演: H7KD · HAKAZE · LuciDreaM · NO LiMIT · ORIKA\nhttp
+ s://edendivision.dothome.co.kr/events/아이돌-피버-메가-발렌타
+ 인
+URL:https://edendivision.dothome.co.kr/events/아이돌-피버-메가-발
+ 렌타인
+END:VEVENT
+BEGIN:VEVENT
+UID:eden-312@edendivision
+DTSTAMP:20261211T055001Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:[공개 예정] HAKAZE · NO LiMIT · ORIKA
+DESCRIPTION:出演: HAKAZE · NO LiMIT · ORIKA\nhttps://edendivision.doth
+ ome.co.kr/events/legacy-vol-3
+URL:https://edendivision.dothome.co.kr/events/legacy-vol-3
+END:VEVENT
+BEGIN:VEVENT
+UID:eden-314@edendivision
+DTSTAMP:20261211T055001Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:[공개 예정] NO LiMIT
+DESCRIPTION:出演: NO LiMIT\nhttps://edendivision.dothome.co.kr/events/
+ 타이반-예정
+URL:https://edendivision.dothome.co.kr/events/타이반-예정
+END:VEVENT
+BEGIN:VEVENT
+UID:eden-315@edendivision
+DTSTAMP:20261211T055001Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:[공개 예정] NO LiMIT
+DESCRIPTION:出演: NO LiMIT\nhttps://edendivision.dothome.co.kr/events/
+ 퓨어-생일-라이브
+URL:https://edendivision.dothome.co.kr/events/퓨어-생일-라이브
 END:VEVENT
 END:VCALENDAR
