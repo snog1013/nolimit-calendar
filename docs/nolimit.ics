@@ -715,23 +715,25 @@ URL:https://edendivision.dothome.co.kr/events/리코-생탄
 END:VEVENT
 BEGIN:VEVENT
 UID:eden-265@edendivision
-DTSTAMP:20261030T095746Z
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-SUMMARY:[공개 예정] LuciDreaM · NO LiMIT
+DTSTAMP:20261214T135803Z
+DTSTART;TZID=Asia/Seoul:20270103T160000
+DTEND;TZID=Asia/Seoul:20270103T180000
+SUMMARY:2027 RIA Birthday Live 『Cult』
+LOCATION:웨스트브릿지 라이브홀
 DESCRIPTION:出演: LuciDreaM · NO LiMIT\nhttps://edendivision.dothome.co
  .kr/events/리아-생탄
 URL:https://edendivision.dothome.co.kr/events/리아-생탄
 END:VEVENT
 BEGIN:VEVENT
 UID:eden-272@edendivision
-DTSTAMP:20261207T131549Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-SUMMARY:[공개 예정] NO LiMIT · ORIKA
+DTSTAMP:20261214T135803Z
+DTSTART;TZID=Asia/Seoul:20270105T182000
+DTEND;TZID=Asia/Seoul:20270105T202000
+SUMMARY:Beyond the Limit : MAYDAY
+LOCATION:아스트라홀
 DESCRIPTION:出演: NO LiMIT · ORIKA\nhttps://edendivision.dothome.co.kr/
- events/노리밋-리리이베-0422
-URL:https://edendivision.dothome.co.kr/events/노리밋-리리이베-0422
+ events/beyond-the-limit-mayday
+URL:https://edendivision.dothome.co.kr/events/beyond-the-limit-mayday
 END:VEVENT
 BEGIN:VEVENT
 UID:eden-278@edendivision
@@ -746,10 +748,11 @@ URL:https://edendivision.dothome.co.kr/events/riyu-birthday-live-好
 END:VEVENT
 BEGIN:VEVENT
 UID:eden-279@edendivision
-DTSTAMP:20261201T155955Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-SUMMARY:[공개 예정] NO LiMIT
+DTSTAMP:20261214T135803Z
+DTSTART;TZID=Asia/Seoul:20270110T131000
+DTEND;TZID=Asia/Seoul:20270110T151000
+SUMMARY:ヒロインシンドローム
+LOCATION:아스트라홀
 DESCRIPTION:出演: NO LiMIT\nhttps://edendivision.dothome.co.kr/events/
  히로생탄
 URL:https://edendivision.dothome.co.kr/events/히로생탄
@@ -856,12 +859,12 @@ URL:https://edendivision.dothome.co.kr/events/에덴-매쉬업-vol
 END:VEVENT
 BEGIN:VEVENT
 UID:eden-309@edendivision
-DTSTAMP:20261211T055001Z
+DTSTAMP:20261214T135803Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:[공개 예정] LuciDreaM · NO LiMIT
-DESCRIPTION:出演: LuciDreaM · NO LiMIT\nhttps://edendivision.dothome.co
- .kr/events/아이돌-블레이즈-예정
+SUMMARY:[공개 예정] H7KD · HAKAZE · LuciDreaM · NO LiMIT · ORIKA
+DESCRIPTION:出演: H7KD · HAKAZE · LuciDreaM · NO LiMIT · ORIKA\nhttp
+ s://edendivision.dothome.co.kr/events/아이돌-블레이즈-예정
 URL:https://edendivision.dothome.co.kr/events/아이돌-블레이즈-예
  정
 END:VEVENT
@@ -916,5 +919,25 @@ SUMMARY:[공개 예정] NO LiMIT
 DESCRIPTION:出演: NO LiMIT\nhttps://edendivision.dothome.co.kr/events/
  퓨어-생일-라이브
 URL:https://edendivision.dothome.co.kr/events/퓨어-생일-라이브
+END:VEVENT
+BEGIN:VEVENT
+UID:eden-320@edendivision
+DTSTAMP:20261214T135803Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:[공개 예정] H7KD · HAKAZE · NO LiMIT
+DESCRIPTION:出演: H7KD · HAKAZE · NO LiMIT\nhttps://edendivision.dotho
+ me.co.kr/events/에덴-주최-e014
+URL:https://edendivision.dothome.co.kr/events/에덴-주최-e014
+END:VEVENT
+BEGIN:VEVENT
+UID:eden-322@edendivision
+DTSTAMP:20261214T135803Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:[공개 예정] H7KD · HAKAZE · NO LiMIT
+DESCRIPTION:出演: H7KD · HAKAZE · NO LiMIT\nhttps://edendivision.dotho
+ me.co.kr/events/아이돌피버
+URL:https://edendivision.dothome.co.kr/events/아이돌피버
 END:VEVENT
 END:VCALENDAR

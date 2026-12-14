@@ -632,22 +632,22 @@
  "265": {
   "id": "265",
   "date": "2027-01-03",
-  "title": "[공개 예정]",
-  "time": "",
-  "venue": "",
+  "title": "2027 RIA Birthday Live 『Cult』",
+  "time": "16:00",
+  "venue": "웨스트브릿지 라이브홀",
   "groups": "LuciDreaM · NO LiMIT",
   "url": "https://edendivision.dothome.co.kr/events/리아-생탄",
-  "stamp": "20261030T095746Z"
+  "stamp": "20261214T135803Z"
  },
  "272": {
   "id": "272",
   "date": "2027-01-05",
-  "title": "[공개 예정]",
-  "time": "",
-  "venue": "",
+  "title": "Beyond the Limit : MAYDAY",
+  "time": "18:20",
+  "venue": "아스트라홀",
   "groups": "NO LiMIT · ORIKA",
-  "url": "https://edendivision.dothome.co.kr/events/노리밋-리리이베-0422",
-  "stamp": "20261207T131549Z"
+  "url": "https://edendivision.dothome.co.kr/events/beyond-the-limit-mayday",
+  "stamp": "20261214T135803Z"
  },
  "278": {
   "id": "278",
@@ -662,12 +662,12 @@
  "279": {
   "id": "279",
   "date": "2027-01-10",
-  "title": "[공개 예정]",
-  "time": "",
-  "venue": "",
+  "title": "ヒロインシンドローム",
+  "time": "13:10",
+  "venue": "아스트라홀",
   "groups": "NO LiMIT",
   "url": "https://edendivision.dothome.co.kr/events/히로생탄",
-  "stamp": "20261201T155955Z"
+  "stamp": "20261214T135803Z"
  },
  "280": {
   "id": "280",
@@ -775,9 +775,9 @@
   "title": "[공개 예정]",
   "time": "",
   "venue": "",
-  "groups": "LuciDreaM · NO LiMIT",
+  "groups": "H7KD · HAKAZE · LuciDreaM · NO LiMIT · ORIKA",
   "url": "https://edendivision.dothome.co.kr/events/아이돌-블레이즈-예정",
-  "stamp": "20261211T055001Z"
+  "stamp": "20261214T135803Z"
  },
  "310": {
   "id": "310",
@@ -828,5 +828,25 @@
   "groups": "NO LiMIT",
   "url": "https://edendivision.dothome.co.kr/events/퓨어-생일-라이브",
   "stamp": "20261211T055001Z"
+ },
+ "320": {
+  "id": "320",
+  "date": "2027-02-24",
+  "title": "[공개 예정]",
+  "time": "",
+  "venue": "",
+  "groups": "H7KD · HAKAZE · NO LiMIT",
+  "url": "https://edendivision.dothome.co.kr/events/에덴-주최-e014",
+  "stamp": "20261214T135803Z"
+ },
+ "322": {
+  "id": "322",
+  "date": "2027-02-28",
+  "title": "[공개 예정]",
+  "time": "",
+  "venue": "",
+  "groups": "H7KD · HAKAZE · NO LiMIT",
+  "url": "https://edendivision.dothome.co.kr/events/아이돌피버",
+  "stamp": "20261214T135803Z"
  }
 }
