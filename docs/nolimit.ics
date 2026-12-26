@@ -759,13 +759,14 @@ URL:https://edendivision.dothome.co.kr/events/히로생탄
 END:VEVENT
 BEGIN:VEVENT
 UID:eden-280@edendivision
-DTSTAMP:20261201T155955Z
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
-SUMMARY:[공개 예정] LuciDreaM · NO LiMIT
-DESCRIPTION:出演: LuciDreaM · NO LiMIT\nhttps://edendivision.dothome.co
- .kr/events/라우드림
-URL:https://edendivision.dothome.co.kr/events/라우드림
+DTSTAMP:20261226T095224Z
+DTSTART;TZID=Asia/Seoul:20270112T182000
+DTEND;TZID=Asia/Seoul:20270112T202000
+SUMMARY:LouDreaM vol.4
+LOCATION:프리즘홀
+DESCRIPTION:出演: HAKAZE · LuciDreaM · NO LiMIT\nhttps://edendivision.
+ dothome.co.kr/events/loudream-vol-4
+URL:https://edendivision.dothome.co.kr/events/loudream-vol-4
 END:VEVENT
 BEGIN:VEVENT
 UID:eden-281@edendivision
